@@ -1,0 +1,59 @@
+.parent {
+    display: flex;
+    width: 100%;
+    border: 2px solid black;
+}
+
+.box {
+    height: 400px;
+    width: 400px;
+    /* max-width: 400px; */
+}
+
+.box1 {
+    background-color: red;
+}
+
+.box2 {
+    background-color: green;
+}
+
+.box3 {
+    background-color: yellow;
+}
+
+
+/* 
+@media screen and (min-width: 380px) {
+    .box2 {
+        background-color: black;
+    }
+}
+
+
+@media screen and (max-width: 767px) {
+    .box2 {
+        background-color: purple;
+    }
+} */
+
+/* 420  black
+480 green */
+
+@media screen and (min-width: 380px) and (max-width: 467px) {
+    .box2 {
+        background-color: black;
+    }
+}
+
+/* @media screen and (min-width: 420px) {
+    .parent {
+        display: block;
+        flex-direction: column;
+    }
+
+    .box1 {
+        background-color: aqua;
+    }
+
+} */
