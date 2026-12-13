@@ -1,0 +1,52 @@
+.parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+
+}
+
+.btn {
+    border: none;
+    height: 45px;
+    width: 180px;
+    background-color: aqua;
+    border-radius: 8px;
+    cursor: pointer;
+    transition-duration: 1s;
+    transition-timing-function: ease-out;
+    transition-property: all;
+    transition-delay: 0.2s;
+}
+
+.btn:hover {
+    background-color: red;
+    /* height: 65px;
+    width: 210px; */
+    /* transform: scale(1.5); */
+    transform: rotate(360deg);
+    color: white;
+}
+
+@keyframes moving {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(20px);
+        transform: rotate(90deg);
+    }
+}
+
+.box {
+
+    animation: moving;
+    animation-duration: 1s;
+    /* animation-iteration-count: infinite; */
+    /* animation-direction: alternate; */
+    height: 56px;
+    width: 56px;
+    background-color: red;
+    border-radius: 8px;
+}

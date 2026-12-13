@@ -1,0 +1,14 @@
+.hero {
+    /* Edit this gradient: https://www.css-gradient.com/?colors=1b4366,0a3779,052640&gd=dbr&from=css */
+    background: #1b4366;
+    background: linear-gradient(135deg, #1b4366 0%, #0a3779 50%, #052640 100%);
+}
+
+
+.my-bg {
+    background-color: #1b4366;
+}
+
+.footer {
+    height: 60px;
+}
