@@ -1,0 +1,47 @@
+@keyframes moveRight {
+    from {
+        transform: translateX(0) rotate(0);
+        /* transform: scale(); */
+
+    }
+
+    to {
+        /* transform: translateY(40px); */
+        transform: translateX(200px) rotate(720deg);
+    }
+}
+
+/* @keyframes moveTop {
+    0% {
+
+    }
+    50%{
+
+    }
+    100% {
+
+    }
+} */
+
+.box {
+    /* animation: moveRight;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear; */
+    animation: moveRight 2s linear infinite alternate;
+    height: 56px;
+    width: 56px;
+    background-color: red;
+    border-radius: 8px;
+}
+
+.my-box {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
+
+/* 1) animate css */
+/* 2) all animation css */
+/* 3) Aos */
