@@ -5,6 +5,8 @@
 
 console.log("world's")
 
+// "this is a sentence"
+
 // first number batao 
 // second number batao 
 // firstnumber + secondnumber 
